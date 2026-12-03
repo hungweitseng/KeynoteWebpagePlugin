@@ -225,18 +225,8 @@ enum KeynoteBridge {
             set w to width of d
             set h to height of d
             tell current slide of d
-                -- A text box (no fill) with the address in black, so it is easy to see and
-                -- edit on the slide. Its size and position mark where the page appears.
-                set sh to make new text item with properties {object text:"web: \(escaped)"}
-                set width of sh to (w * 0.6) as integer
-                set height of sh to (h * 0.6) as integer
-                set position of sh to {(w * 0.2) as integer, (h * 0.2) as integer}
-                try
-                    set color of object text of sh to {0, 0, 0}
-                end try
-                try
-                    set size of object text of sh to 20
-                end try
+                set sh to make new shape with properties {object text:"web: \(escaped)", width:(w * 0.6) as integer, height:(h * 0.6) as integer, position:{(w * 0.2) as integer, (h * 0.2) as integer}}
+                \(transparent ? "try\n                    set opacity of sh to 0\n                end try" : "")
             end tell
         end tell
         return "ok"

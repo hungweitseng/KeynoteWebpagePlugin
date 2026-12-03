@@ -51,11 +51,10 @@ Parts the site paints itself, like panels, cards and toolbars, keep their colors
 how much shows through depends on the site. JupyterLab, for example, paints most of
 its interface and stays largely opaque.
 
-**Transparent background** is ticked by default in the insert dialog. The inserted
-placeholder is a text box with no fill, showing the address in black, so it's easy
-to find and edit. On pages with a clear background, that black address text shows
-through the page during the show. If that bothers you, set the text color to
-match the slide, or shrink the text.
+When you insert a transparent object from the menu, the placeholder box is made
+invisible (opacity 0) so it doesn't show through the page. To select it later, click
+where it is, or use ⌘A on the slide. To see it again, raise its opacity under
+Format ▸ Style.
 
 ## Presenting
 

@@ -228,12 +228,11 @@ final class AppDelegate: NSObject, NSApplicationDelegate, NSMenuDelegate {
         NSApp.activate(ignoringOtherApps: true)
         let alert = NSAlert()
         alert.messageText = "Insert Web Object"
-        alert.informativeText = "Enter the web address. A placeholder box showing the address is added to the selected slide; move and resize it to where the page should appear."
+        alert.informativeText = "Enter the web address. A placeholder box is added to the selected slide; move and resize it to where the page should appear."
         let field = NSTextField(frame: NSRect(x: 0, y: 30, width: 320, height: 24))
         let transparentBox = NSButton(checkboxWithTitle: "Transparent background (let the slide show through)",
                                       target: nil, action: nil)
         transparentBox.frame = NSRect(x: 0, y: 0, width: 320, height: 22)
-        transparentBox.state = .on                        // transparent by default
         let accessory = NSView(frame: NSRect(x: 0, y: 0, width: 320, height: 56))
         accessory.addSubview(field)
         accessory.addSubview(transparentBox)
