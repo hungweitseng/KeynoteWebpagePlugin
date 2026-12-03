@@ -1,0 +1,43 @@
+{
+  "": {
+    "dependencies": "/Users/bunny/Library/CloudStorage/Dropbox-ESCAL/Hung-Wei Tseng/MiniProjects/KeynoteWebpage/.build/arm64-apple-macosx/release/KeynoteWebpage.build/KeynoteWebpage.d",
+    "object": "/Users/bunny/Library/CloudStorage/Dropbox-ESCAL/Hung-Wei Tseng/MiniProjects/KeynoteWebpage/.build/arm64-apple-macosx/release/KeynoteWebpage.build/KeynoteWebpage.o",
+    "swift-dependencies": "/Users/bunny/Library/CloudStorage/Dropbox-ESCAL/Hung-Wei Tseng/MiniProjects/KeynoteWebpage/.build/arm64-apple-macosx/release/KeynoteWebpage.build/primary.swiftdeps"
+  },
+  "/Users/bunny/Library/CloudStorage/Dropbox-ESCAL/Hung-Wei Tseng/MiniProjects/KeynoteWebpage/Sources/KeynoteWebpage/AppDelegate.swift": {
+    "object": "/Users/bunny/Library/CloudStorage/Dropbox-ESCAL/Hung-Wei Tseng/MiniProjects/KeynoteWebpage/.build/arm64-apple-macosx/release/KeynoteWebpage.build/AppDelegate.swift.o",
+    "swiftmodule": "/Users/bunny/Library/CloudStorage/Dropbox-ESCAL/Hung-Wei Tseng/MiniProjects/KeynoteWebpage/.build/arm64-apple-macosx/release/KeynoteWebpage.build/AppDelegate~partial.swiftmodule",
+    "swift-dependencies": "/Users/bunny/Library/CloudStorage/Dropbox-ESCAL/Hung-Wei Tseng/MiniProjects/KeynoteWebpage/.build/arm64-apple-macosx/release/KeynoteWebpage.build/AppDelegate.swiftdeps",
+    "diagnostics": "/Users/bunny/Library/CloudStorage/Dropbox-ESCAL/Hung-Wei Tseng/MiniProjects/KeynoteWebpage/.build/arm64-apple-macosx/release/KeynoteWebpage.build/AppDelegate.dia"
+  },
+  "/Users/bunny/Library/CloudStorage/Dropbox-ESCAL/Hung-Wei Tseng/MiniProjects/KeynoteWebpage/Sources/KeynoteWebpage/KeynoteBridge.swift": {
+    "object": "/Users/bunny/Library/CloudStorage/Dropbox-ESCAL/Hung-Wei Tseng/MiniProjects/KeynoteWebpage/.build/arm64-apple-macosx/release/KeynoteWebpage.build/KeynoteBridge.swift.o",
+    "swiftmodule": "/Users/bunny/Library/CloudStorage/Dropbox-ESCAL/Hung-Wei Tseng/MiniProjects/KeynoteWebpage/.build/arm64-apple-macosx/release/KeynoteWebpage.build/KeynoteBridge~partial.swiftmodule",
+    "swift-dependencies": "/Users/bunny/Library/CloudStorage/Dropbox-ESCAL/Hung-Wei Tseng/MiniProjects/KeynoteWebpage/.build/arm64-apple-macosx/release/KeynoteWebpage.build/KeynoteBridge.swiftdeps",
+    "diagnostics": "/Users/bunny/Library/CloudStorage/Dropbox-ESCAL/Hung-Wei Tseng/MiniProjects/KeynoteWebpage/.build/arm64-apple-macosx/release/KeynoteWebpage.build/KeynoteBridge.dia"
+  },
+  "/Users/bunny/Library/CloudStorage/Dropbox-ESCAL/Hung-Wei Tseng/MiniProjects/KeynoteWebpage/Sources/KeynoteWebpage/KeynoteWebpageApp.swift": {
+    "object": "/Users/bunny/Library/CloudStorage/Dropbox-ESCAL/Hung-Wei Tseng/MiniProjects/KeynoteWebpage/.build/arm64-apple-macosx/release/KeynoteWebpage.build/KeynoteWebpageApp.swift.o",
+    "swiftmodule": "/Users/bunny/Library/CloudStorage/Dropbox-ESCAL/Hung-Wei Tseng/MiniProjects/KeynoteWebpage/.build/arm64-apple-macosx/release/KeynoteWebpage.build/KeynoteWebpageApp~partial.swiftmodule",
+    "swift-dependencies": "/Users/bunny/Library/CloudStorage/Dropbox-ESCAL/Hung-Wei Tseng/MiniProjects/KeynoteWebpage/.build/arm64-apple-macosx/release/KeynoteWebpage.build/KeynoteWebpageApp.swiftdeps",
+    "diagnostics": "/Users/bunny/Library/CloudStorage/Dropbox-ESCAL/Hung-Wei Tseng/MiniProjects/KeynoteWebpage/.build/arm64-apple-macosx/release/KeynoteWebpage.build/KeynoteWebpageApp.dia"
+  },
+  "/Users/bunny/Library/CloudStorage/Dropbox-ESCAL/Hung-Wei Tseng/MiniProjects/KeynoteWebpage/Sources/KeynoteWebpage/Log.swift": {
+    "object": "/Users/bunny/Library/CloudStorage/Dropbox-ESCAL/Hung-Wei Tseng/MiniProjects/KeynoteWebpage/.build/arm64-apple-macosx/release/KeynoteWebpage.build/Log.swift.o",
+    "swiftmodule": "/Users/bunny/Library/CloudStorage/Dropbox-ESCAL/Hung-Wei Tseng/MiniProjects/KeynoteWebpage/.build/arm64-apple-macosx/release/KeynoteWebpage.build/Log~partial.swiftmodule",
+    "swift-dependencies": "/Users/bunny/Library/CloudStorage/Dropbox-ESCAL/Hung-Wei Tseng/MiniProjects/KeynoteWebpage/.build/arm64-apple-macosx/release/KeynoteWebpage.build/Log.swiftdeps",
+    "diagnostics": "/Users/bunny/Library/CloudStorage/Dropbox-ESCAL/Hung-Wei Tseng/MiniProjects/KeynoteWebpage/.build/arm64-apple-macosx/release/KeynoteWebpage.build/Log.dia"
+  },
+  "/Users/bunny/Library/CloudStorage/Dropbox-ESCAL/Hung-Wei Tseng/MiniProjects/KeynoteWebpage/Sources/KeynoteWebpage/SlideLocator.swift": {
+    "object": "/Users/bunny/Library/CloudStorage/Dropbox-ESCAL/Hung-Wei Tseng/MiniProjects/KeynoteWebpage/.build/arm64-apple-macosx/release/KeynoteWebpage.build/SlideLocator.swift.o",
+    "swiftmodule": "/Users/bunny/Library/CloudStorage/Dropbox-ESCAL/Hung-Wei Tseng/MiniProjects/KeynoteWebpage/.build/arm64-apple-macosx/release/KeynoteWebpage.build/SlideLocator~partial.swiftmodule",
+    "swift-dependencies": "/Users/bunny/Library/CloudStorage/Dropbox-ESCAL/Hung-Wei Tseng/MiniProjects/KeynoteWebpage/.build/arm64-apple-macosx/release/KeynoteWebpage.build/SlideLocator.swiftdeps",
+    "diagnostics": "/Users/bunny/Library/CloudStorage/Dropbox-ESCAL/Hung-Wei Tseng/MiniProjects/KeynoteWebpage/.build/arm64-apple-macosx/release/KeynoteWebpage.build/SlideLocator.dia"
+  },
+  "/Users/bunny/Library/CloudStorage/Dropbox-ESCAL/Hung-Wei Tseng/MiniProjects/KeynoteWebpage/Sources/KeynoteWebpage/WebPanel.swift": {
+    "object": "/Users/bunny/Library/CloudStorage/Dropbox-ESCAL/Hung-Wei Tseng/MiniProjects/KeynoteWebpage/.build/arm64-apple-macosx/release/KeynoteWebpage.build/WebPanel.swift.o",
+    "swiftmodule": "/Users/bunny/Library/CloudStorage/Dropbox-ESCAL/Hung-Wei Tseng/MiniProjects/KeynoteWebpage/.build/arm64-apple-macosx/release/KeynoteWebpage.build/WebPanel~partial.swiftmodule",
+    "swift-dependencies": "/Users/bunny/Library/CloudStorage/Dropbox-ESCAL/Hung-Wei Tseng/MiniProjects/KeynoteWebpage/.build/arm64-apple-macosx/release/KeynoteWebpage.build/WebPanel.swiftdeps",
+    "diagnostics": "/Users/bunny/Library/CloudStorage/Dropbox-ESCAL/Hung-Wei Tseng/MiniProjects/KeynoteWebpage/.build/arm64-apple-macosx/release/KeynoteWebpage.build/WebPanel.dia"
+  }
+}
