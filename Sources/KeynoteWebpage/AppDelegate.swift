@@ -117,49 +117,49 @@ final class AppDelegate: NSObject, NSApplicationDelegate, NSMenuDelegate {
 
         let status: String
         if KeynoteBridge.runningApp == nil {
-            status = "Keynote is not running"
+            status = L("status.keynoteNotRunning")
         } else if let err = KeynoteBridge.lastError {
-            status = "Keynote error: \(err)"
+            status = L("status.keynoteError", err)
         } else if lastSlideKey == nil {
-            status = "Waiting for a slideshow"
+            status = L("status.waiting")
         } else {
             let n = slide?.objects.count ?? 0
-            status = n == 0 ? "Playing — no web objects on this slide" : "Playing — showing \(n) web object\(n == 1 ? "" : "s")"
+            status = n == 0 ? L("status.noObjects") : (n == 1 ? L("status.showingOne") : L("status.showingMany", n))
         }
         let s = NSMenuItem(title: status, action: nil, keyEquivalent: "")
         s.isEnabled = false
         menu.addItem(s)
         if KeynoteBridge.runningApp != nil {
-            let info = NSMenuItem(title: "Using " + KeynoteBridge.targetDescription, action: nil, keyEquivalent: "")
+            let info = NSMenuItem(title: L("status.using", KeynoteBridge.targetDescription), action: nil, keyEquivalent: "")
             info.isEnabled = false
             menu.addItem(info)
         }
         menu.addItem(.separator())
 
-        let toggle = NSMenuItem(title: "Show Web Objects", action: #selector(toggleEnabled), keyEquivalent: "")
+        let toggle = NSMenuItem(title: L("menu.showWebObjects"), action: #selector(toggleEnabled), keyEquivalent: "")
         toggle.state = enabled ? .on : .off
         toggle.target = self
         menu.addItem(toggle)
 
-        let insert = NSMenuItem(title: "Insert Web Object on Current Slide…", action: #selector(insertObject), keyEquivalent: "")
+        let insert = NSMenuItem(title: L("menu.insert"), action: #selector(insertObject), keyEquivalent: "")
         insert.target = self
         menu.addItem(insert)
 
-        let reload = NSMenuItem(title: "Reload Pages", action: #selector(reloadPages), keyEquivalent: "")
+        let reload = NSMenuItem(title: L("menu.reload"), action: #selector(reloadPages), keyEquivalent: "")
         reload.target = self
         menu.addItem(reload)
 
-        let test = NSMenuItem(title: "Test Overlay (5 seconds)", action: #selector(testOverlay), keyEquivalent: "")
+        let test = NSMenuItem(title: L("menu.test"), action: #selector(testOverlay), keyEquivalent: "")
         test.target = self
         menu.addItem(test)
 
-        let log = NSMenuItem(title: "Open Log", action: #selector(openLog), keyEquivalent: "")
+        let log = NSMenuItem(title: L("menu.openLog"), action: #selector(openLog), keyEquivalent: "")
         log.target = self
         menu.addItem(log)
 
         // Screen picker
         let screenMenu = NSMenu()
-        let auto = NSMenuItem(title: "Automatic", action: #selector(pickScreen(_:)), keyEquivalent: "")
+        let auto = NSMenuItem(title: L("menu.screenAutomatic"), action: #selector(pickScreen(_:)), keyEquivalent: "")
         auto.target = self
         auto.representedObject = nil
         auto.state = screenChoice == .auto ? .on : .off
@@ -172,12 +172,12 @@ final class AppDelegate: NSObject, NSApplicationDelegate, NSMenuDelegate {
             item.state = screenChoice == .screen(id) ? .on : .off
             screenMenu.addItem(item)
         }
-        let screenItem = NSMenuItem(title: "Slideshow Screen", action: nil, keyEquivalent: "")
+        let screenItem = NSMenuItem(title: L("menu.slideshowScreen"), action: nil, keyEquivalent: "")
         screenItem.submenu = screenMenu
         menu.addItem(screenItem)
 
         menu.addItem(.separator())
-        let quit = NSMenuItem(title: "Quit KeynoteWebpage", action: #selector(NSApplication.terminate(_:)), keyEquivalent: "q")
+        let quit = NSMenuItem(title: L("menu.quit"), action: #selector(NSApplication.terminate(_:)), keyEquivalent: "q")
         menu.addItem(quit)
     }
 
@@ -227,10 +227,10 @@ final class AppDelegate: NSObject, NSApplicationDelegate, NSMenuDelegate {
     @objc private func insertObject() {
         NSApp.activate(ignoringOtherApps: true)
         let alert = NSAlert()
-        alert.messageText = "Insert Web Object"
-        alert.informativeText = "Enter the web address. A placeholder box is added to the selected slide; move and resize it to where the page should appear."
+        alert.messageText = L("insert.title")
+        alert.informativeText = L("insert.message")
         let field = NSTextField(frame: NSRect(x: 0, y: 30, width: 320, height: 24))
-        let transparentBox = NSButton(checkboxWithTitle: "Transparent background (let the slide show through)",
+        let transparentBox = NSButton(checkboxWithTitle: L("insert.transparent"),
                                       target: nil, action: nil)
         transparentBox.frame = NSRect(x: 0, y: 0, width: 320, height: 22)
         let accessory = NSView(frame: NSRect(x: 0, y: 0, width: 320, height: 56))
@@ -243,16 +243,16 @@ final class AppDelegate: NSObject, NSApplicationDelegate, NSMenuDelegate {
             field.stringValue = clip
         }
         alert.accessoryView = accessory
-        alert.addButton(withTitle: "Insert")
-        alert.addButton(withTitle: "Cancel")
+        alert.addButton(withTitle: L("insert.button"))
+        alert.addButton(withTitle: L("common.cancel"))
         alert.window.initialFirstResponder = field
         guard alert.runModal() == .alertFirstButtonReturn else { return }
         let url = field.stringValue.trimmingCharacters(in: .whitespacesAndNewlines)
         guard !url.isEmpty else { return }
         if let err = KeynoteBridge.insertPlaceholder(url: url, transparent: transparentBox.state == .on) {
             let e = NSAlert()
-            e.messageText = "Couldn't insert the web object"
-            e.informativeText = err + "\n\nMake sure a presentation is open in Keynote (not playing) and that KeynoteWebpage is allowed to control Keynote in System Settings → Privacy & Security → Automation."
+            e.messageText = L("insert.failedTitle")
+            e.informativeText = err + "\n\n" + L("insert.failedHelp")
             e.runModal()
         }
     }

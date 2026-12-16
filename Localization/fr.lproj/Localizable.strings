@@ -1,0 +1,36 @@
+/* KeynoteWebpage app strings. Source language: en.lproj. */
+
+"status.keynoteNotRunning" = "Keynote n’est pas ouvert";
+"status.keynoteError" = "Erreur Keynote : %@";
+"status.waiting" = "En attente d’un diaporama";
+"status.noObjects" = "Lecture — aucun objet web sur cette diapositive";
+"status.showingOne" = "Lecture — 1 objet web affiché";
+"status.showingMany" = "Lecture — %ld objets web affichés";
+"status.using" = "Utilise %@";
+"menu.showWebObjects" = "Afficher les objets web";
+"menu.insert" = "Insérer un objet web sur la diapositive actuelle…";
+"menu.reload" = "Recharger les pages";
+"menu.test" = "Tester la superposition (5 secondes)";
+"menu.openLog" = "Ouvrir le journal";
+"menu.screenAutomatic" = "Automatique";
+"menu.slideshowScreen" = "Écran du diaporama";
+"menu.quit" = "Quitter KeynoteWebpage";
+"insert.title" = "Insérer un objet web";
+"insert.message" = "Saisissez l’adresse web. Un cadre de substitution est ajouté à la diapositive sélectionnée ; déplacez-le et redimensionnez-le là où la page doit apparaître.";
+"insert.transparent" = "Arrière-plan transparent (laisse voir la diapositive)";
+"insert.button" = "Insérer";
+"common.cancel" = "Annuler";
+"insert.failedTitle" = "Impossible d’insérer l’objet web";
+"insert.failedHelp" = "Vérifiez qu’une présentation est ouverte dans Keynote (sans lecture en cours) et que KeynoteWebpage est autorisé à contrôler Keynote dans Réglages Système → Confidentialité et sécurité → Automatisation.";
+"error.noDocument" = "Aucune présentation n’est ouverte dans Keynote. Ouvrez votre présentation, sélectionnez une diapositive, puis réessayez.";
+"error.stopShow" = "Arrêtez d’abord le diaporama, sélectionnez une diapositive, puis réessayez.";
+"error.keynoteNotRunning" = "Keynote n’est pas ouvert. Ouvrez d’abord votre présentation dans Keynote.";
+"error.compile" = "Impossible de préparer la commande AppleScript.";
+"error.target" = "(Cible : %@)";
+"edit.menu" = "Édition";
+"edit.undo" = "Annuler";
+"edit.redo" = "Rétablir";
+"edit.cut" = "Couper";
+"edit.copy" = "Copier";
+"edit.paste" = "Coller";
+"edit.selectAll" = "Tout sélectionner";

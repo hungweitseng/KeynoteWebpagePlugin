@@ -1,0 +1,41 @@
+{
+ "InfoPlist.strings": {
+  "NSAppleEventsUsageDescription": "KeynoteWebpage watches which Keynote slide is playing so it can show live web pages on it."
+ },
+ "Localizable.strings": {
+  "common.cancel": "Cancel",
+  "edit.copy": "Copy",
+  "edit.cut": "Cut",
+  "edit.menu": "Edit",
+  "edit.paste": "Paste",
+  "edit.redo": "Redo",
+  "edit.selectAll": "Select All",
+  "edit.undo": "Undo",
+  "error.compile": "Could not prepare the AppleScript command.",
+  "error.keynoteNotRunning": "Keynote is not running. Open your deck in Keynote first.",
+  "error.noDocument": "No presentation is open in Keynote. Open your deck first, select a slide, then try again.",
+  "error.stopShow": "Stop the slideshow first, select a slide, then try again.",
+  "error.target": "(Target: %@)",
+  "insert.button": "Insert",
+  "insert.failedHelp": "Make sure a presentation is open in Keynote (not playing) and that KeynoteWebpage is allowed to control Keynote in System Settings → Privacy & Security → Automation.",
+  "insert.failedTitle": "Couldn’t insert the web object",
+  "insert.message": "Enter the web address. A placeholder box is added to the selected slide; move and resize it to where the page should appear.",
+  "insert.title": "Insert Web Object",
+  "insert.transparent": "Transparent background (let the slide show through)",
+  "menu.insert": "Insert Web Object on Current Slide…",
+  "menu.openLog": "Open Log",
+  "menu.quit": "Quit KeynoteWebpage",
+  "menu.reload": "Reload Pages",
+  "menu.screenAutomatic": "Automatic",
+  "menu.showWebObjects": "Show Web Objects",
+  "menu.slideshowScreen": "Slideshow Screen",
+  "menu.test": "Test Overlay (5 seconds)",
+  "status.keynoteError": "Keynote error: %@",
+  "status.keynoteNotRunning": "Keynote is not running",
+  "status.noObjects": "Playing — no web objects on this slide",
+  "status.showingMany": "Playing — showing %ld web objects",
+  "status.showingOne": "Playing — showing 1 web object",
+  "status.using": "Using %@",
+  "status.waiting": "Waiting for a slideshow"
+ }
+}

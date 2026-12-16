@@ -1,0 +1,2 @@
+/* Text macOS shows in the Automation permission prompt. */
+"NSAppleEventsUsageDescription" = "KeynoteWebpage detecta qué diapositiva de Keynote se está reproduciendo para mostrar páginas web en vivo sobre ella.";

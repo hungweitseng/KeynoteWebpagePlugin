@@ -1,0 +1,2 @@
+/* Text macOS shows in the Automation permission prompt. */
+"NSAppleEventsUsageDescription" = "KeynoteWebpage 會偵測 Keynote 正在播放哪一張幻燈片，以便在上面顯示即時網頁。";

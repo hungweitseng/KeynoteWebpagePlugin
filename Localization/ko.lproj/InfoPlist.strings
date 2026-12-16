@@ -1,0 +1,2 @@
+/* Text macOS shows in the Automation permission prompt. */
+"NSAppleEventsUsageDescription" = "KeynoteWebpage는 Keynote에서 재생 중인 슬라이드를 확인하여 그 위에 실시간 웹 페이지를 표시합니다.";

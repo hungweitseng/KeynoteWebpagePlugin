@@ -1,0 +1,36 @@
+/* KeynoteWebpage app strings. Source language: en.lproj. */
+
+"status.keynoteNotRunning" = "Keynote is not running";
+"status.keynoteError" = "Keynote error: %@";
+"status.waiting" = "Waiting for a slideshow";
+"status.noObjects" = "Playing — no web objects on this slide";
+"status.showingOne" = "Playing — showing 1 web object";
+"status.showingMany" = "Playing — showing %ld web objects";
+"status.using" = "Using %@";
+"menu.showWebObjects" = "Show Web Objects";
+"menu.insert" = "Insert Web Object on Current Slide…";
+"menu.reload" = "Reload Pages";
+"menu.test" = "Test Overlay (5 seconds)";
+"menu.openLog" = "Open Log";
+"menu.screenAutomatic" = "Automatic";
+"menu.slideshowScreen" = "Slideshow Screen";
+"menu.quit" = "Quit KeynoteWebpage";
+"insert.title" = "Insert Web Object";
+"insert.message" = "Enter the web address. A placeholder box is added to the selected slide; move and resize it to where the page should appear.";
+"insert.transparent" = "Transparent background (let the slide show through)";
+"insert.button" = "Insert";
+"common.cancel" = "Cancel";
+"insert.failedTitle" = "Couldn’t insert the web object";
+"insert.failedHelp" = "Make sure a presentation is open in Keynote (not playing) and that KeynoteWebpage is allowed to control Keynote in System Settings → Privacy & Security → Automation.";
+"error.noDocument" = "No presentation is open in Keynote. Open your deck first, select a slide, then try again.";
+"error.stopShow" = "Stop the slideshow first, select a slide, then try again.";
+"error.keynoteNotRunning" = "Keynote is not running. Open your deck in Keynote first.";
+"error.compile" = "Could not prepare the AppleScript command.";
+"error.target" = "(Target: %@)";
+"edit.menu" = "Edit";
+"edit.undo" = "Undo";
+"edit.redo" = "Redo";
+"edit.cut" = "Cut";
+"edit.copy" = "Copy";
+"edit.paste" = "Paste";
+"edit.selectAll" = "Select All";
