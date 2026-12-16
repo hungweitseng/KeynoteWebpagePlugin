@@ -1,0 +1,36 @@
+/* KeynoteWebpage app strings. Source language: en.lproj. */
+
+"status.keynoteNotRunning" = "Keynote が起動していません";
+"status.keynoteError" = "Keynote エラー：%@";
+"status.waiting" = "スライドショーの開始を待っています";
+"status.noObjects" = "再生中 — このスライドに Web オブジェクトはありません";
+"status.showingOne" = "再生中 — Web オブジェクトを 1 個表示中";
+"status.showingMany" = "再生中 — Web オブジェクトを %ld 個表示中";
+"status.using" = "使用中：%@";
+"menu.showWebObjects" = "Web オブジェクトを表示";
+"menu.insert" = "現在のスライドに Web オブジェクトを挿入…";
+"menu.reload" = "ページを再読み込み";
+"menu.test" = "オーバーレイをテスト（5 秒）";
+"menu.openLog" = "ログを開く";
+"menu.screenAutomatic" = "自動";
+"menu.slideshowScreen" = "スライドショーの画面";
+"menu.quit" = "KeynoteWebpage を終了";
+"insert.title" = "Web オブジェクトを挿入";
+"insert.message" = "Web アドレスを入力してください。選択中のスライドにプレースホルダの枠が追加されます。ページを表示したい位置と大きさに合わせて移動・サイズ変更してください。";
+"insert.transparent" = "背景を透明にする（スライドが透けて見えます）";
+"insert.button" = "挿入";
+"common.cancel" = "キャンセル";
+"insert.failedTitle" = "Web オブジェクトを挿入できませんでした";
+"insert.failedHelp" = "Keynote でプレゼンテーションが開いていて（再生中ではなく）、「システム設定」→「プライバシーとセキュリティ」→「オートメーション」で KeynoteWebpage に Keynote の制御が許可されていることを確認してください。";
+"error.noDocument" = "Keynote でプレゼンテーションが開かれていません。プレゼンテーションを開いてスライドを選択し、もう一度お試しください。";
+"error.stopShow" = "スライドショーを停止してからスライドを選択し、もう一度お試しください。";
+"error.keynoteNotRunning" = "Keynote が起動していません。先に Keynote でプレゼンテーションを開いてください。";
+"error.compile" = "AppleScript コマンドを準備できませんでした。";
+"error.target" = "（対象：%@）";
+"edit.menu" = "編集";
+"edit.undo" = "取り消す";
+"edit.redo" = "やり直す";
+"edit.cut" = "カット";
+"edit.copy" = "コピー";
+"edit.paste" = "ペースト";
+"edit.selectAll" = "すべてを選択";

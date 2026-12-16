@@ -10,6 +10,9 @@ rm -rf "$APP"
 mkdir -p "$APP/Contents/MacOS" "$APP/Contents/Resources"
 cp .build/release/KeynoteWebpage "$APP/Contents/MacOS/KeynoteWebpage"
 
+# Translations: one <language>.lproj folder per language
+cp -R Localization/*.lproj "$APP/Contents/Resources/"
+
 # Menu-bar icon (template image, 1x and 2x)
 cp Icon/MenuBarIcon.png Icon/MenuBarIcon@2x.png "$APP/Contents/Resources/"
 
@@ -34,6 +37,11 @@ cat > "$APP/Contents/Info.plist" <<'PLIST'
     <key>CFBundleExecutable</key>           <string>KeynoteWebpage</string>
     <key>CFBundlePackageType</key>          <string>APPL</string>
     <key>CFBundleIconFile</key>             <string>AppIcon</string>
+    <key>CFBundleDevelopmentRegion</key>    <string>en</string>
+    <key>CFBundleLocalizations</key>
+    <array>
+LANGS_PLACEHOLDER
+    </array>
     <key>CFBundleShortVersionString</key>   <string>0.1</string>
     <key>CFBundleVersion</key>              <string>1</string>
     <key>LSMinimumSystemVersion</key>       <string>13.0</string>
@@ -45,6 +53,18 @@ cat > "$APP/Contents/Info.plist" <<'PLIST'
 </dict>
 </plist>
 PLIST
+
+# List every language in Localization/ in the Info.plist
+LANGS=""
+for d in Localization/*.lproj; do
+  LANGS+="        <string>$(basename "$d" .lproj)</string>"$'\n'
+done
+python3 - "$APP/Contents/Info.plist" "$LANGS" <<'PY'
+import sys
+path, langs = sys.argv[1], sys.argv[2].rstrip("\n")
+s = open(path).read().replace("LANGS_PLACEHOLDER", langs)
+open(path, "w").write(s)
+PY
 
 # Ad-hoc signature so macOS remembers the Automation permission between launches.
 codesign --force --deep --sign - "$APP"

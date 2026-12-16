@@ -1,115 +1,126 @@
+<!-- LANGUAGES:START -->
+**English** · [繁體中文](README.zh-TW.md) · [简体中文](README.zh-CN.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md)
+<!-- LANGUAGES:END -->
+
 # KeynoteWebpage — live web pages on Keynote slides
 
-KeynoteWebpage is a small menu-bar app that works the way Poll Everywhere does with Keynote.
-You put a placeholder box on a slide and tag it with a URL. While the slideshow plays,
-KeynoteWebpage floats a live, clickable web page exactly over that box. When you leave the
-slide, the page goes away.
+KeynoteWebpage is a small macOS menu-bar app that puts live, clickable web pages on your
+Keynote slides. You mark a spot on a slide with a placeholder tagged with a web address.
+While the slideshow plays, KeynoteWebpage shows the real page right over that spot, and
+it disappears when you leave the slide.
 
-## Build
+## Install
 
-Requires macOS 13+ and Xcode or the Command Line Tools (`xcode-select --install`).
+**Download:** open `Release/KeynoteWebpage.dmg` and drag KeynoteWebpage into Applications.
+
+**Or build it yourself.** You need macOS 13 or later and Xcode or the Command Line Tools
+(`xcode-select --install`):
 
 ```bash
-cd KeynoteWebpage
+git clone https://github.com/hungweitseng/KeynoteWebpagePlugin.git
+cd KeynoteWebpagePlugin
 ./build.sh
 open KeynoteWebpage.app
 ```
 
-The KeynoteWebpage icon (a screen with a globe) appears in the menu bar. To work on the code in Xcode, open `Package.swift`.
+The KeynoteWebpage icon, a screen with a globe, appears in the menu bar. To work on the
+code in Xcode, open `Package.swift`.
 
-## One-time setup
+**Allow it to control Keynote.** The first time KeynoteWebpage talks to Keynote, macOS
+asks whether KeynoteWebpage may control Keynote. Click **OK**. If you missed it, turn it on
+in System Settings → Privacy & Security → Automation → KeynoteWebpage → Keynote.
 
-1. **Automation permission.** The first time KeynoteWebpage talks to Keynote, macOS asks
-   "KeynoteWebpage wants to control Keynote". Click **OK**. If you missed it, turn it on under
-   System Settings → Privacy & Security → Automation → KeynoteWebpage → Keynote.
-2. **Full screen or In Window.** Pages are drawn above Keynote's slideshow in both normal
-   full-screen play and **Play ▸ In Window**. If a page ever fails to appear in full
-   screen, try Play ▸ In Window and enlarge the window. KeynoteWebpage finds the
-   slideshow window by its shape.
-
-## Putting a web page on a slide
+## Put a web page on a slide
 
 Use any of these:
 
-- **Menu:** KeynoteWebpage menu → *Insert Web Object on Current Slide…*, then type a URL.
-  This adds a box tagged `web: <url>`. Move and resize it to where the page should be.
+- **Menu:** choose *Insert Web Object on Current Slide…* from the KeynoteWebpage menu and
+  type an address. This adds a box tagged `web: <address>`. Move and resize it to where
+  the page should appear.
 - **Shape or text box:** make one whose text starts with `web:`, for example
   `web: https://www.ece.ucr.edu`. The `https://` is optional.
 - **Image:** use a screenshot of the page as the placeholder, so the slide still looks
-  right if KeynoteWebpage isn't running. Put `web: <url>` in the image's description
+  right without KeynoteWebpage. Put `web: <address>` in the image's description
   (Format → Image → Description).
-- **Presenter notes:** a line `web: <url>` fills the **whole slide** with the page.
+- **Presenter notes:** a line `web: <address>` fills the **whole slide** with the page.
 
-A slide can hold several web objects.
+A slide can hold several web pages.
 
 ### Transparent background
 
-Add the word `transparent` after the address, for example
-`web: https://example.com transparent`, or tick **Transparent background** in the insert
-dialog. KeynoteWebpage clears the page's own background so your slide shows through.
-Parts the site paints itself, like panels, cards and toolbars, keep their colors, so
-how much shows through depends on the site. JupyterLab, for example, paints most of
-its interface and stays largely opaque.
+Add the word `transparent` after the address, as in `web: https://example.com transparent`,
+or tick **Transparent background** in the insert dialog. The page's own background is
+cleared so your slide shows through. Parts the site draws itself, such as panels and
+toolbars, keep their colors, so how much shows through depends on the site.
 
-When you insert a transparent object from the menu, the placeholder box is made
-invisible (opacity 0) so it doesn't show through the page. To select it later, click
-where it is, or use ⌘A on the slide. To see it again, raise its opacity under
-Format ▸ Style.
+A transparent box inserted from the menu is made invisible (opacity 0) so it doesn't
+show through the page. To select it later, click where it is or press ⌘A on the slide.
+To see it again, raise its opacity in Format → Style.
 
-## Presenting
+## Present
 
-Play the slideshow. On a tagged slide, the page appears over the placeholder:
+Play the slideshow as usual, full screen or with Play → In Window. On a tagged slide the
+page appears over its placeholder.
 
-- **Mouse:** click links, scroll, and fill in forms right on the slide. Keynote hides the
-  mouse pointer during full-screen play, so KeynoteWebpage draws its own pointer while
-  the mouse is over a web page. To see the pointer everywhere on your slides, turn on
-  Keynote ▸ Settings ▸ Slideshow ▸ "Show pointer when using the mouse or trackpad."
-- **Clicker / Page Up / Page Down / Esc:** these always go to Keynote, even after you
-  have clicked into the page.
-- **Arrow keys and Space:** once you click into a page, these scroll the page. Use the
-  clicker, Page Down, or click outside the page to go back to driving Keynote.
-- **Page state:** pages stay loaded for the whole session, so going back to a slide
-  shows the page as you left it. *Reload Pages* in the menu starts them fresh.
-- **Logins:** cookies are saved, so a site you log into stays logged in.
+- **Mouse:** click links, scroll and fill in forms right on the slide. Keynote hides the
+  pointer in full-screen play, so KeynoteWebpage draws its own pointer over web pages.
+  To see the pointer on every slide, turn on Keynote → Settings → Slideshow →
+  "Show pointer when using the mouse or trackpad".
+- **Clicker, Page Up, Page Down and Esc** always control Keynote, even after you click
+  into a page.
+- **Arrow keys and Space** scroll the page once you click into it. Use the clicker or
+  Page Down to move on.
+- **Pages stay loaded** for the session, so going back to a slide shows the page as you
+  left it. *Reload Pages* in the menu starts them fresh.
+- **Sign-ins are remembered**, so a site you log into once stays logged in.
+- **Multiple displays:** KeynoteWebpage works out which screen shows the slideshow. If it
+  picks the wrong one, choose the screen under *Slideshow Screen* in the menu.
 
-**Multiple displays:** KeynoteWebpage guesses which screen shows the slideshow (with Presenter
-Display on, it picks the secondary screen). If it guesses wrong, choose one under
-*Slideshow Screen* in the menu.
+## Languages
 
-## Test checklist (please run through this once)
+The app follows your Mac's language: English, 繁體中文, 简体中文, 日本語, 한국어,
+Español, Français and Deutsch. To run it in another language than your Mac, choose one
+for KeynoteWebpage in System Settings → General → Language & Region → Applications.
 
-1. Build and launch. The globe icon appears, and the menu says "Waiting for a slideshow".
-2. Open a deck and use *Insert Web Object…* with `example.com`. A box tagged
-   `web: https://example.com` appears on the selected slide.
-3. Play the slideshow on the laptop screen alone. The page should appear exactly over
-   the box. Check that it's lined up, then click a link.
-4. Advance with the clicker or arrow keys. The page disappears. Go back and it reappears.
-5. Click into the page, then press Page Down. Keynote should advance.
-6. Press Esc to end the show. The page disappears.
-7. Connect a projector or second display with Presenter Display on and repeat step 3.
-   If the page lands on the wrong screen, use *Slideshow Screen*.
-8. Optional: try Keynote's **Play in Window** mode.
+This README and the app's text are translated automatically. When `README.md` or
+`Localization/en.lproj` changes on `main`, a GitHub Action
+(`.github/workflows/translate.yml`) runs `scripts/translate.py`, which uses the Claude API
+to update only what changed, and commits the results. It needs a repository secret named
+`ANTHROPIC_API_KEY`. You can also run it yourself:
 
-If something is off, tell me what you see, especially for step 3 (is the page offset?
-the wrong size? not showing at all?) and the status line at the top of the menu.
+```bash
+ANTHROPIC_API_KEY=... python3 scripts/translate.py
+```
+
+To add a language, add it to `LANGS` in `scripts/translate.py` and run the script with
+`--force`. `build.sh` includes every folder in `Localization/` in the app. Corrections to
+a translated app string are kept until its English text changes.
+
+## Troubleshooting
+
+- The first line of the menu shows what KeynoteWebpage sees: whether a slideshow is
+  playing and how many web pages are on the current slide.
+- *Test Overlay* shows a sample page in the middle of the screen for 5 seconds, to check
+  that KeynoteWebpage can draw over other apps.
+- *Open Log* opens `~/Library/Logs/KeynoteWebpage.log`, which records each step: the
+  slideshow, the placeholders found, the slideshow window and where each page was placed.
 
 ## Known limits
 
-- Objects inside a **group** aren't detected. Ungroup the placeholder.
-- **Rotation** is ignored. The page is drawn as an upright rectangle.
+- Placeholders inside a **group** aren't found. Ungroup them.
+- **Rotation** is ignored. The page is always an upright rectangle.
 - **Build animations** on the placeholder are ignored. The page shows as soon as the
   slide does.
-- In **Play in Window** mode, the position assumes a standard title bar, so it may be a
-  few points off.
-- The page sits on top of the slide, so Keynote objects layered *above* the placeholder
-  are covered.
+- In Play → In Window, the page may be a few points off, depending on the window's
+  title bar.
+- The page covers anything layered above the placeholder on the slide.
 
 ## How it works
 
-`KeynoteBridge.swift` asks Keynote over AppleScript, about three times a second,
-whether a show is playing and which slide is showing. When the slide changes, it reads
-the slide size and every shape, text box, image, and presenter-notes line tagged
-`web:`. `SlideLocator.swift` finds the slideshow window, fits the slide into it the same
-way Keynote letterboxes it, and maps each placeholder's slide coordinates to screen
-coordinates. `WebPanel.swift` is a borderless WebKit panel at shielding-window level
-that never activates KeynoteWebpage, so Keynote stays frontmost and keeps your clicker.
+`KeynoteBridge.swift` asks Keynote through AppleScript, about three times a second,
+whether a slideshow is playing and which slide is showing. When the slide changes, it
+reads the slide size and every shape, text box, image and presenter-notes line tagged
+`web:`. `SlideLocator.swift` finds the slideshow window, fits the slide into it the way
+Keynote does, and converts each placeholder's position to screen coordinates.
+`WebPanel.swift` is a borderless WebKit window that floats above the slideshow without
+taking focus, so Keynote keeps responding to your clicker.

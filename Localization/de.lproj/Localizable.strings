@@ -1,0 +1,36 @@
+/* KeynoteWebpage app strings. Source language: en.lproj. */
+
+"status.keynoteNotRunning" = "Keynote ist nicht geöffnet";
+"status.keynoteError" = "Keynote-Fehler: %@";
+"status.waiting" = "Warte auf eine Präsentation";
+"status.noObjects" = "Wiedergabe — keine Webobjekte auf dieser Folie";
+"status.showingOne" = "Wiedergabe — 1 Webobjekt wird angezeigt";
+"status.showingMany" = "Wiedergabe — %ld Webobjekte werden angezeigt";
+"status.using" = "Verwendet %@";
+"menu.showWebObjects" = "Webobjekte anzeigen";
+"menu.insert" = "Webobjekt auf aktueller Folie einfügen …";
+"menu.reload" = "Seiten neu laden";
+"menu.test" = "Overlay testen (5 Sekunden)";
+"menu.openLog" = "Protokoll öffnen";
+"menu.screenAutomatic" = "Automatisch";
+"menu.slideshowScreen" = "Bildschirm für Präsentation";
+"menu.quit" = "KeynoteWebpage beenden";
+"insert.title" = "Webobjekt einfügen";
+"insert.message" = "Gib die Webadresse ein. Auf der ausgewählten Folie wird ein Platzhalterfeld eingefügt; verschiebe es und passe seine Größe an die Stelle an, an der die Seite erscheinen soll.";
+"insert.transparent" = "Transparenter Hintergrund (Folie scheint durch)";
+"insert.button" = "Einfügen";
+"common.cancel" = "Abbrechen";
+"insert.failedTitle" = "Webobjekt konnte nicht eingefügt werden";
+"insert.failedHelp" = "Stelle sicher, dass in Keynote eine Präsentation geöffnet ist (ohne laufende Wiedergabe) und dass KeynoteWebpage Keynote steuern darf: Systemeinstellungen → Datenschutz & Sicherheit → Automation.";
+"error.noDocument" = "In Keynote ist keine Präsentation geöffnet. Öffne deine Präsentation, wähle eine Folie aus und versuche es erneut.";
+"error.stopShow" = "Beende zuerst die Präsentation, wähle eine Folie aus und versuche es erneut.";
+"error.keynoteNotRunning" = "Keynote ist nicht geöffnet. Öffne zuerst deine Präsentation in Keynote.";
+"error.compile" = "Der AppleScript-Befehl konnte nicht vorbereitet werden.";
+"error.target" = "(Ziel: %@)";
+"edit.menu" = "Bearbeiten";
+"edit.undo" = "Widerrufen";
+"edit.redo" = "Wiederholen";
+"edit.cut" = "Ausschneiden";
+"edit.copy" = "Kopieren";
+"edit.paste" = "Einsetzen";
+"edit.selectAll" = "Alles auswählen";

@@ -1,0 +1,36 @@
+/* KeynoteWebpage app strings. Source language: en.lproj. */
+
+"status.keynoteNotRunning" = "Keynote 未运行";
+"status.keynoteError" = "Keynote 错误：%@";
+"status.waiting" = "等待播放幻灯片";
+"status.noObjects" = "播放中 — 此幻灯片没有网页对象";
+"status.showingOne" = "播放中 — 显示 1 个网页对象";
+"status.showingMany" = "播放中 — 显示 %ld 个网页对象";
+"status.using" = "使用 %@";
+"menu.showWebObjects" = "显示网页对象";
+"menu.insert" = "在当前幻灯片插入网页对象…";
+"menu.reload" = "重新载入网页";
+"menu.test" = "测试叠加窗口（5 秒）";
+"menu.openLog" = "打开日志";
+"menu.screenAutomatic" = "自动";
+"menu.slideshowScreen" = "幻灯片放映屏幕";
+"menu.quit" = "退出 KeynoteWebpage";
+"insert.title" = "插入网页对象";
+"insert.message" = "输入网址。系统会在所选幻灯片上添加一个占位框；请将它移动并调整到网页要显示的位置和大小。";
+"insert.transparent" = "透明背景（让幻灯片透出来）";
+"insert.button" = "插入";
+"common.cancel" = "取消";
+"insert.failedTitle" = "无法插入网页对象";
+"insert.failedHelp" = "请确认 Keynote 中已打开演示文稿（且未在播放），并已在“系统设置”→“隐私与安全性”→“自动化”中允许 KeynoteWebpage 控制 Keynote。";
+"error.noDocument" = "Keynote 中没有打开的演示文稿。请先打开演示文稿并选择一张幻灯片，然后重试。";
+"error.stopShow" = "请先停止放映，选择一张幻灯片，然后重试。";
+"error.keynoteNotRunning" = "Keynote 未运行。请先在 Keynote 中打开演示文稿。";
+"error.compile" = "无法准备 AppleScript 命令。";
+"error.target" = "（目标：%@）";
+"edit.menu" = "编辑";
+"edit.undo" = "撤销";
+"edit.redo" = "重做";
+"edit.cut" = "剪切";
+"edit.copy" = "拷贝";
+"edit.paste" = "粘贴";
+"edit.selectAll" = "全选";

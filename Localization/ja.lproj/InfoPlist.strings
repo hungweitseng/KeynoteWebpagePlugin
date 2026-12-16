@@ -1,0 +1,2 @@
+/* Text macOS shows in the Automation permission prompt. */
+"NSAppleEventsUsageDescription" = "KeynoteWebpage は、Keynote で再生中のスライドを確認し、その上にライブの Web ページを表示します。";

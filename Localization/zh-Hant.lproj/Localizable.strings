@@ -1,0 +1,36 @@
+/* KeynoteWebpage app strings. Source language: en.lproj. */
+
+"status.keynoteNotRunning" = "Keynote 未在執行";
+"status.keynoteError" = "Keynote 錯誤：%@";
+"status.waiting" = "等待播放幻燈片秀";
+"status.noObjects" = "播放中 — 此幻燈片沒有網頁物件";
+"status.showingOne" = "播放中 — 顯示 1 個網頁物件";
+"status.showingMany" = "播放中 — 顯示 %ld 個網頁物件";
+"status.using" = "使用 %@";
+"menu.showWebObjects" = "顯示網頁物件";
+"menu.insert" = "在目前幻燈片插入網頁物件…";
+"menu.reload" = "重新載入網頁";
+"menu.test" = "測試覆蓋視窗（5 秒）";
+"menu.openLog" = "打開記錄檔";
+"menu.screenAutomatic" = "自動";
+"menu.slideshowScreen" = "幻燈片秀螢幕";
+"menu.quit" = "結束 KeynoteWebpage";
+"insert.title" = "插入網頁物件";
+"insert.message" = "輸入網址。系統會在選取的幻燈片上加入一個佔位框；請將它移動並調整到網頁要出現的位置與大小。";
+"insert.transparent" = "透明背景（讓幻燈片透出來）";
+"insert.button" = "插入";
+"common.cancel" = "取消";
+"insert.failedTitle" = "無法插入網頁物件";
+"insert.failedHelp" = "請確認 Keynote 中已打開簡報（且未在播放），並已在「系統設定」→「隱私權與安全性」→「自動化」中允許 KeynoteWebpage 控制 Keynote。";
+"error.noDocument" = "Keynote 中沒有打開的簡報。請先打開簡報並選取一張幻燈片，然後再試一次。";
+"error.stopShow" = "請先停止幻燈片秀，選取一張幻燈片，然後再試一次。";
+"error.keynoteNotRunning" = "Keynote 未在執行。請先在 Keynote 中打開簡報。";
+"error.compile" = "無法準備 AppleScript 指令。";
+"error.target" = "（目標：%@）";
+"edit.menu" = "編輯";
+"edit.undo" = "還原";
+"edit.redo" = "重做";
+"edit.cut" = "剪下";
+"edit.copy" = "拷貝";
+"edit.paste" = "貼上";
+"edit.selectAll" = "全選";

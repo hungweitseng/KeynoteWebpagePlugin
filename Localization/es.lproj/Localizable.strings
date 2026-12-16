@@ -1,0 +1,36 @@
+/* KeynoteWebpage app strings. Source language: en.lproj. */
+
+"status.keynoteNotRunning" = "Keynote no se está ejecutando";
+"status.keynoteError" = "Error de Keynote: %@";
+"status.waiting" = "Esperando una presentación";
+"status.noObjects" = "Reproduciendo — no hay objetos web en esta diapositiva";
+"status.showingOne" = "Reproduciendo — mostrando 1 objeto web";
+"status.showingMany" = "Reproduciendo — mostrando %ld objetos web";
+"status.using" = "Usando %@";
+"menu.showWebObjects" = "Mostrar objetos web";
+"menu.insert" = "Insertar objeto web en la diapositiva actual…";
+"menu.reload" = "Volver a cargar las páginas";
+"menu.test" = "Probar superposición (5 segundos)";
+"menu.openLog" = "Abrir registro";
+"menu.screenAutomatic" = "Automática";
+"menu.slideshowScreen" = "Pantalla de la presentación";
+"menu.quit" = "Salir de KeynoteWebpage";
+"insert.title" = "Insertar objeto web";
+"insert.message" = "Introduce la dirección web. Se añadirá un recuadro de marcador de posición a la diapositiva seleccionada; muévelo y cambia su tamaño donde deba aparecer la página.";
+"insert.transparent" = "Fondo transparente (deja ver la diapositiva)";
+"insert.button" = "Insertar";
+"common.cancel" = "Cancelar";
+"insert.failedTitle" = "No se pudo insertar el objeto web";
+"insert.failedHelp" = "Asegúrate de que haya una presentación abierta en Keynote (sin reproducirse) y de que KeynoteWebpage tenga permiso para controlar Keynote en Ajustes del Sistema → Privacidad y seguridad → Automatización.";
+"error.noDocument" = "No hay ninguna presentación abierta en Keynote. Abre tu presentación, selecciona una diapositiva e inténtalo de nuevo.";
+"error.stopShow" = "Detén primero la presentación, selecciona una diapositiva e inténtalo de nuevo.";
+"error.keynoteNotRunning" = "Keynote no se está ejecutando. Abre primero tu presentación en Keynote.";
+"error.compile" = "No se pudo preparar el comando de AppleScript.";
+"error.target" = "(Destino: %@)";
+"edit.menu" = "Edición";
+"edit.undo" = "Deshacer";
+"edit.redo" = "Rehacer";
+"edit.cut" = "Cortar";
+"edit.copy" = "Copiar";
+"edit.paste" = "Pegar";
+"edit.selectAll" = "Seleccionar todo";

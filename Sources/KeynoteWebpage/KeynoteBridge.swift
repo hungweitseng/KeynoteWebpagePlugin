@@ -218,8 +218,8 @@ enum KeynoteBridge {
                          .replacingOccurrences(of: "\"", with: "\\\"")
         let src = """
         tell __KEYNOTE__
-            if (count of documents) is 0 then error "No presentation is open in Keynote. Open your deck first, select a slide, then try again."
-            if playing then error "Stop the slideshow first, select a slide, then try again."
+            if (count of documents) is 0 then error "KW_NO_DOCUMENT"
+            if playing then error "KW_PLAYING"
             activate
             set d to front document
             set w to width of d
@@ -231,13 +231,15 @@ enum KeynoteBridge {
         end tell
         return "ok"
         """
-        guard runningApp != nil else { return "Keynote is not running. Open your deck in Keynote first." }
-        guard let insertScript = script(src) else { return "Could not compile script" }
+        guard runningApp != nil else { return L("error.keynoteNotRunning") }
+        guard let insertScript = script(src) else { return L("error.compile") }
         var err: NSDictionary?
         _ = insertScript.executeAndReturnError(&err)
         if let err {
             let msg = (err[NSAppleScript.errorMessage] as? String) ?? "\(err)"
-            return msg + "\n\n(Target: \(targetDescription))"
+            if msg.contains("KW_NO_DOCUMENT") { return L("error.noDocument") }
+            if msg.contains("KW_PLAYING") { return L("error.stopShow") }
+            return msg + "\n\n" + L("error.target", targetDescription)
         }
         return nil
     }
